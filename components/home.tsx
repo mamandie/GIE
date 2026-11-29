@@ -390,7 +390,7 @@ export default function Home() {
                   <span className="gold-line" /> GIE OPPORTUNITÉ D’AFRIQUE
                 </div>
                 <h1 id="home-title">
-                  {["Un continent d’ambitions.", "Un avenir à bâtir ensemble."].map(
+                  {["Là où les talents se rencontre, des idées naissent et prennent vie pour faire grandir l’Afrique."].map(
                     (line, li) => (
                       <span key={li} style={{ display: "block" }}>
                         {line.split("").map((ch, i) => (
