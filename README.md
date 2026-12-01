@@ -18,7 +18,7 @@ npm run typecheck
 npm run build
 ```
 
-Le dossier `out/` contient le site, le service `api/contact.php` et ses dépendances PHP. Déployer son contenu à la racine web. Garder `mail-config.local.php` dans le dossier parent de cette racine, jamais dans `out/` ou `public/`. Le script SFTP ne déploie pas ce fichier privé. Le choix du domaine et l’abonnement ne sont pas modifiés par ce projet.
+Le dossier `out/` contient le site, le service `api/contact.php` et ses dépendances PHP. Déployer son contenu à la racine web. Garder `mail-config.local.php` dans le dossier parent de cette racine, jamais dans `out/` ou `public/`. Le script SFTP peut créer ce fichier privé depuis le secret GitHub `MAIL_SMTP_PASSWORD`. Le choix du domaine et l’abonnement ne sont pas modifiés par ce projet.
 
 ## Formulaire et réception des e-mails
 
@@ -31,6 +31,12 @@ Tous les messages du formulaire sont envoyés à **gie.oasn@gmail.com**, destina
 5. Si le domaine change, adapter `allowed_origins` dans la configuration privée. Pour un fournisseur SMTP différent, modifier `smtp_host`, `smtp_port` (465 ou 587) et `smtp_user` ; le destinataire reste le compte du GIE.
 
 Le service peut aussi lire `MAIL_SMTP_HOST`, `MAIL_SMTP_PORT`, `MAIL_SMTP_USER`, `MAIL_SMTP_PASSWORD` et `MAIL_ALLOWED_ORIGINS` (origines séparées par des virgules) depuis l’environnement PHP du serveur. Il ne lit pas les fichiers `.env` de Next.js.
+
+### Configuration OVH depuis le navigateur GitHub
+
+Dans le dépôt GitHub, ouvrir **Settings → Secrets and variables → Actions → New repository secret**. Créer `MAIL_SMTP_PASSWORD` avec uniquement le mot de passe d’application Google du compte `gie.oasn@gmail.com` (la valeur de `smtp_password` dans le fichier local, sans les guillemets). Ne pas le placer dans un fichier versionné.
+
+Pousser ces modifications sur `prod`, puis lancer le workflow **Deploy to OVH (FTP)** depuis **Actions → Run workflow** en sélectionnant `prod` si nécessaire. Le déploiement écrit `26kfape5xi/mail-config.local.php` par SFTP avec les permissions `0600`, hors du dossier public `26kfape5xi/out/`. Il configure Gmail avec les valeurs par défaut du service. Quand le secret est fourni, il remplace la configuration mail distante ; sans secret, il conserve un fichier existant et refuse le déploiement s’il manque. Le fichier local et le secret ne sont jamais copiés dans `out/`.
 
 Le mail est en français, bleu nuit et or, avec logo embarqué (visible même sans URL publique du site), coordonnées, organisation, objet, message, date de Dakar et bouton de réponse. Le champ `Reply-To` permet de répondre directement au visiteur. Les messages envoyés par un simple lien `mailto:` gardent la mise en forme choisie par le visiteur.
 

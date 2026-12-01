@@ -1,6 +1,7 @@
 import { Client } from "ssh2";
 import fs from "node:fs";
 import path from "node:path";
+import { deployMailConfig } from "./deploy-mail-config.mjs";
 
 const rawHost = process.env.FTP_SERVER || "";
 const host = rawHost
@@ -123,6 +124,7 @@ conn.on("ready", () => {
       let count = 0;
       for (const target of targets) {
         await mkdirp(sftp, target);
+        await deployMailConfig(sftp, target, process.env.MAIL_SMTP_PASSWORD);
         for (const file of files) {
           const remote = target === "." ? file.remote : `${target}/${file.remote}`;
           await mkdirp(sftp, path.posix.dirname(remote));
