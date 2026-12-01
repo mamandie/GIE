@@ -27,6 +27,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Setup PHP and Composer
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: openssl
+          tools: composer:v2
+          coverage: none
+
+      - name: Install mail dependencies
+        run: composer install --working-dir=server/mail --no-dev --prefer-dist --no-interaction --no-progress --optimize-autoloader
+
       - name: Typecheck
         run: npm run typecheck
 
