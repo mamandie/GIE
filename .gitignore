@@ -4,3 +4,5 @@ out
 *.tsbuildinfo
 .env*
 !.env.example
+mail-config.local.php
+server/mail/vendor/

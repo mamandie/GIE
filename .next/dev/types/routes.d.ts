@@ -6,12 +6,13 @@ type AppRouteHandlerRoutes = "/robots.txt" | "/sitemap.xml"
 type PageRoutes = never
 type LayoutRoutes = "/"
 type RedirectRoutes = never
-type RewriteRoutes = never
+type RewriteRoutes = "/api/contact.php"
 type Routes = AppRoutes | PageRoutes | LayoutRoutes | RedirectRoutes | RewriteRoutes | AppRouteHandlerRoutes
 
 
 interface ParamMap {
   "/": {}
+  "/api/contact.php": {}
   "/domaines/[slug]": { "slug": string; }
   "/robots.txt": {}
   "/sitemap.xml": {}

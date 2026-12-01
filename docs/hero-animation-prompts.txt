@@ -1,0 +1,18 @@
+Tool: built-in image_gen (no CLI).
+Source: public/images/Aube africaine, innovation et prospérité.png
+Final assets:
+  public/images/hero-landscape-without-drone.png
+  public/images/hero-drone.png
+  public/images/hero-landscape-animated-sun.png
+
+Background prompt:
+Use case: precise-object-edit. Edit target: the supplied landscape hero illustration. Remove ONLY the small flying quadcopter drone centered near x=1205 y=546 (original canvas 1672x941). Seamlessly fill its former silhouette with the surrounding pastel sunset sky and distant mountain backdrop. Keep the exact full composition, framing, aspect ratio, people, faces, Africa outline, all buildings, crops, colors and detail unchanged. Do not crop or add anything. Output the full image at its original resolution if possible. This is a clean background layer for an animated website.
+
+Drone prompt:
+Use case: background-extraction. Edit target: supplied scene. Extract ONLY the small quadcopter drone located near x=1205 y=546 in the 1672x941 source image. Produce a clean high fidelity cutout matching this same drone, its viewing angle, black rotor arms, light central body, landing gear and underslung camera. Absolutely nothing else: genuinely transparent background including the gaps between landing legs and rotors. Crop closely around this single drone, with about 5% transparent padding. Wide aspect ratio roughly 2.6:1. No scene, no sky, no text, no additional drone. This is a website animation sprite.
+
+Final drone cleanup prompt:
+Use case: background-extraction. Clean up the alpha edges of this drone sprite. Remove ALL stray blue, yellow, red, gray, white and pink halo/noise around the upper central fuselage and between all propeller arms. Only the solid actual drone should remain opaque. Every surrounding pixel and every gap between propellers and legs must be truly transparent. Preserve drone shape, scale, camera, viewing angle, colors, full framing and canvas dimensions. No other changes. Output clean production-ready transparent PNG.
+
+Sun background prompt (input: hero-landscape-without-drone.png):
+Use case: precise-object-edit. Edit target: supplied 1672x941 website landscape. Remove ONLY the small circular bright white sun disk centered at x=574 y=398, radius about 24px, just left of the worker's white hardhat. Replace the disk with continuous golden sunset sky matching immediately surrounding sky. Preserve the warm diffuse sunset glow but leave NO white circle or sun disk, since a moving sun will be composited separately. Keep the worker and hardhat edges exactly intact. Keep every other element, every face, Africa map, golden network lines, sky clouds, buildings, crops, composition, framing and resolution unchanged. Do not add a drone. No crop. Full original image, same 1672x941 dimensions.

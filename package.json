@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --hostname 0.0.0.0",
-    "build": "next build --webpack",
+    "dev": "node scripts/dev.mjs",
+    "build": "next build --webpack && node scripts/package-mail.mjs",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:mail": "php tests/contact-mail.php && node --test tests/contact-http.mjs",
+    "mail:preview": "php scripts/preview-mail.php"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

@@ -157,10 +157,10 @@ export default function Home() {
   const [legal, setLegal] = useState<string | null>(null);
   const [paused, setPaused] = useState(false);
   const [formStatus, setFormStatus] = useState("");
-  const video = useRef<HTMLVideoElement>(null);
+  const [isSending, setIsSending] = useState(false);
+  const sending = useRef(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   const modal = useRef<HTMLDialogElement>(null);
-  const reduce = useReducedMotion();
   useEffect(() => {
     setTheme(document.documentElement.dataset.theme || "dark");
     const onScroll = () => setScrolled(window.scrollY > 35);
@@ -182,12 +182,6 @@ export default function Home() {
       observer.disconnect();
     };
   }, []);
-  useEffect(() => {
-    if (reduce) {
-      video.current?.pause();
-      setPaused(true);
-    }
-  }, [reduce]);
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
     const close = (e: KeyboardEvent) => {
@@ -233,45 +227,46 @@ export default function Home() {
       localStorage.setItem("gie-theme", next);
     } catch {}
   };
-  const toggleVideo = () => {
-    if (paused) {
-      video.current
-        ?.play()
-        .then(() => setPaused(false))
-        .catch(() => setPaused(true));
-    } else {
-      video.current?.pause();
-      setPaused(true);
-    }
-  };
   const submit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (sending.current) return;
     const form = e.currentTarget;
     const values = new FormData(form);
     if (values.get("website")) return;
-    const endpoint = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT;
-    if (!endpoint) {
-      setFormStatus(
-        "Le formulaire n’est pas encore connecté. Aucun message n’a été envoyé.",
-      );
-      return;
-    }
+    const endpoint = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || "/api/contact.php";
+    sending.current = true;
+    setIsSending(true);
     setFormStatus("Envoi en cours…");
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 25000);
     try {
       const response = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(Object.fromEntries(values)),
+        signal: controller.signal,
       });
-      if (!response.ok) throw new Error();
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) {
+        setFormStatus(
+          typeof result.message === "string"
+            ? result.message
+            : "L’envoi a échoué. Veuillez réessayer ou écrire à gie.oasn@gmail.com.",
+        );
+        return;
+      }
       setFormStatus(
         "Merci, votre message a bien été envoyé. Nous reviendrons vers vous.",
       );
       form.reset();
     } catch {
       setFormStatus(
-        "L’envoi a échoué. Veuillez réessayer dans quelques instants.",
+        "L’envoi n’a pas pu être confirmé. Veuillez réessayer ou écrire à gie.oasn@gmail.com.",
       );
+    } finally {
+      window.clearTimeout(timeout);
+      sending.current = false;
+      setIsSending(false);
     }
   };
   return (
@@ -358,26 +353,33 @@ export default function Home() {
       )}
       <main id="contenu" inert={menuOpen}>
         <section className="hero" id="accueil" aria-label="GIE Opportunité d’Afrique">
-          <div className="hero-media">
-            <video
-              ref={video}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              poster="/images/hero-poster.webp"
-              aria-label="Présentation du GIE Opportunité d’Afrique"
-              onPlay={() => setPaused(false)}
-              onPause={() => setPaused(true)}
-            >
-              <source src="/hero.mp4" type="video/mp4" />
-            </video>
+          <div
+            className="hero-media"
+            style={{ animationPlayState: paused ? "paused" : "running" }}
+          >
+            <div className="hero-scene">
+              <img
+                className="hero-image"
+                src="/images/hero-landscape-without-drone.png"
+                alt="Des professionnels africains devant des champs, des infrastructures et une carte lumineuse de l’Afrique, avec un drone en vol."
+                width={1672}
+                height={941}
+                fetchPriority="high"
+              />
+              <div className="hero-sun" aria-hidden="true" />
+              <img
+                className="hero-drone"
+                src="/images/hero-drone.png"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
           </div>
           <button
-            className="video-control"
-            onClick={toggleVideo}
-            aria-label={paused ? "Lire la vidéo d’accueil" : "Mettre la vidéo en pause"}
+            type="button"
+            className="hero-animation-control"
+            onClick={() => setPaused((current) => !current)}
+            aria-label={paused ? "Reprendre l’animation d’accueil" : "Mettre l’animation en pause"}
           >
             {paused ? <Play size={16} /> : <Pause size={16} />}
           </button>
@@ -829,7 +831,7 @@ export default function Home() {
               )}
             </Reveal>
             <Reveal className="contact-form-wrap">
-              <form onSubmit={submit}>
+              <form onSubmit={submit} aria-busy={isSending}>
                 <h3>Parlons de vos ambitions.</h3>
                 <p className="form-intro">
                   Présentez-nous votre idée, votre organisation ou votre envie
@@ -911,14 +913,9 @@ export default function Home() {
                     </button>
                   </span>
                 </label>
-                <button type="submit" className="button gold send-button">
-                  Envoyer mon message <Send size={17} />
+                <button type="submit" className="button gold send-button" disabled={isSending}>
+                  {isSending ? "Envoi en cours…" : "Envoyer mon message"} <Send size={17} />
                 </button>
-                {!process.env.NEXT_PUBLIC_CONTACT_ENDPOINT && (
-                  <p className="form-notice">
-                    L’envoi de messages sera disponible prochainement.
-                  </p>
-                )}
                 <p className="form-status" role="status" aria-live="polite">
                   {formStatus}
                 </p>
@@ -1071,9 +1068,9 @@ export default function Home() {
               <>
                 <p>
                   Le formulaire recueille uniquement les informations que vous
-                  saisissez pour traiter votre demande de contact. L’envoi n’est
-                  pas activé tant que le service de messagerie n’est pas
-                  configuré.
+                  saisissez pour traiter votre demande de contact. Votre message
+                  est transmis à l’équipe du GIE à l’adresse gie.oasn@gmail.com,
+                  via le service de messagerie configuré sur le serveur.
                 </p>
                 <p>
                   Votre préférence de thème est enregistrée localement dans
@@ -1081,9 +1078,10 @@ export default function Home() {
                   publicitaire n’est intégré à cette version.
                 </p>
                 <p>
-                  Le responsable du traitement, les destinataires, la durée de
-                  conservation et le contact pour exercer vos droits seront
-                  précisés avant l’activation du formulaire.
+                  Pour toute demande concernant les informations transmises,
+                  vous pouvez écrire à gie.oasn@gmail.com. Le responsable du
+                  traitement et la durée de conservation devront être précisés
+                  avant l’ouverture publique du site.
                 </p>
               </>
             )}
