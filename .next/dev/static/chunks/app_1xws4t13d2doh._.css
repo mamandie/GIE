@@ -1786,6 +1786,28 @@ form label .optional {
   display: grid;
 }
 
+.field-error {
+  color: #ffb4ab;
+  margin-top: 7px;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+  display: block;
+}
+
+[data-theme="light"] .field-error {
+  color: #a42620;
+}
+
+form [aria-invalid="true"] {
+  border-color: #db6b63;
+}
+
+.consent + .field-error {
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+
 input:not([type="checkbox"]), select, textarea {
   background: var(--bg);
   border: 1px solid var(--line);

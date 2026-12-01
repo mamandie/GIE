@@ -28,6 +28,12 @@ $valid = [
     'consent' => 'on', 'website' => '',
 ];
 check(validateContact($valid)['name'] === 'Aminata Diop', 'Valider un vrai message');
+check(validateContact($valid)['phone'] === '', 'Téléphone facultatif pour les anciens formulaires');
+$withPhone = validateContact(array_replace($valid, ['phone' => ' +221 77 123 45 67 ']));
+check($withPhone['phone'] === '+221 77 123 45 67', 'Conserver un numéro international sans espaces superflus');
+check(str_contains(contactEmailHtml($withPhone), '+221 77 123 45 67'), 'Téléphone dans le mail HTML');
+check(str_contains(contactEmailText($withPhone), '+221 77 123 45 67'), 'Téléphone dans le mail texte');
+check(str_contains(contactEmailHtml(array_replace($valid, ['phone' => '<b>test</b>'])), '&lt;b&gt;test&lt;/b&gt;'), 'Échapper le téléphone dans le mail HTML');
 check(validateContact(array_replace($valid, ['message' => str_repeat('é', 5000)]))['message'] !== '', 'Compter les caractères Unicode');
 foreach ([
     ['email' => "aminata@example.com\r\nBcc: autre@example.com"],
@@ -35,6 +41,8 @@ foreach ([
     ['email' => 'adresse-invalide'], ['email' => ['aminata@example.com']],
     ['consent' => false], ['subject' => 'Objet inventé'], ['website' => 'spam.example'],
     ['message' => 'Court'], ['message' => str_repeat('é', 5001)],
+    ['phone' => str_repeat('1', 41)], ['phone' => ['123']], ['phone' => "123\r\n456"],
+    ['phone' => 'bonjour'], ['phone' => '123'], ['phone' => str_repeat('1', 16)],
 ] as $invalid) rejects(array_replace($valid, $invalid), 'Rejeter ' . array_key_first($invalid));
 
 $unsafe = validateContact(array_replace($valid, [

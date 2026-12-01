@@ -8,6 +8,7 @@ function contactEmailHtml(array $data): string
     $email = $escape($data['email']);
     $emailHref = $escape('mailto:' . rawurlencode($data['email']));
     $organization = $escape($data['organization'] ?: 'Non précisée');
+    $phone = $escape(($data['phone'] ?? '') ?: 'Non précisé');
     $subject = $escape($data['subject']);
     $message = nl2br($escape($data['message']));
     $date = (new DateTimeImmutable('now', new DateTimeZone('Africa/Dakar')))->format('d/m/Y à H:i');
@@ -38,7 +39,7 @@ function contactEmailHtml(array $data): string
 <tr><td style="padding:20px 20px 6px;color:#738095;font-size:11px;letter-spacing:1px;">CONTACT</td></tr>
 <tr><td style="padding:0 20px 6px;color:#102840;font-size:18px;font-weight:bold;overflow-wrap:anywhere;">{$name}</td></tr>
 <tr><td style="padding:0 20px 18px;font-size:14px;overflow-wrap:anywhere;"><a href="{$emailHref}" style="color:#225d93;text-decoration:underline;">{$email}</a></td></tr>
-<tr><td style="padding:14px 20px 20px;border-top:1px solid #e5eaf0;color:#66768a;font-size:13px;line-height:1.7;"><strong style="color:#102840;">Organisation :</strong> {$organization}<br><strong style="color:#102840;">Reçu le :</strong> {$date} (Dakar)</td></tr>
+<tr><td style="padding:14px 20px 20px;border-top:1px solid #e5eaf0;color:#66768a;font-size:13px;line-height:1.7;"><strong style="color:#102840;">Organisation :</strong> {$organization}<br><strong style="color:#102840;">Téléphone :</strong> {$phone}<br><strong style="color:#102840;">Reçu le :</strong> {$date} (Dakar)</td></tr>
 </table>
 </td></tr>
 <tr><td style="padding:0 32px 28px;">
@@ -64,6 +65,7 @@ function contactEmailText(array $data): string
 {
     return "GIE Opportunité d’Afrique — Nouveau contact\n\n"
         . "Objet : {$data['subject']}\nNom : {$data['name']}\nE-mail : {$data['email']}\n"
+        . 'Téléphone : ' . (($data['phone'] ?? '') ?: 'Non précisé') . "\n"
         . 'Organisation : ' . ($data['organization'] ?: 'Non précisée') . "\n\n"
         . "Message :\n{$data['message']}\n\nRépondre à : {$data['email']}\n";
 }

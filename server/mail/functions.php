@@ -22,7 +22,7 @@ function validateContact(mixed $input): array
     if (!is_array($input) || array_is_list($input)) {
         throw new InvalidArgumentException('Le message est invalide.');
     }
-    $limits = ['name' => 120, 'email' => 254, 'organization' => 160, 'subject' => 100, 'message' => 5000, 'website' => 200];
+    $limits = ['name' => 120, 'email' => 254, 'organization' => 160, 'phone' => 40, 'subject' => 100, 'message' => 5000, 'website' => 200];
     $data = [];
     foreach ($limits as $field => $limit) {
         $value = $input[$field] ?? '';
@@ -41,6 +41,10 @@ function validateContact(mixed $input): array
     }
     if ($data['name'] === '' || !filter_var($data['email'], FILTER_VALIDATE_EMAIL)) {
         throw new InvalidArgumentException('Veuillez renseigner votre nom et une adresse e-mail valide.');
+    }
+    $phoneDigits = preg_replace('/\D/', '', $data['phone']);
+    if ($data['phone'] !== '' && (!preg_match('/^\+?[\d\s().-]+$/D', $data['phone']) || strlen($phoneDigits) < 6 || strlen($phoneDigits) > 15)) {
+        throw new InvalidArgumentException('Veuillez saisir un numéro de téléphone valide, par exemple +221 77 123 45 67.');
     }
     if (!in_array($data['subject'], [
         'Devenir partenaire', 'Rejoindre le GIE', 'Opportunité d’investissement', 'Demande d’information', 'Autre demande',

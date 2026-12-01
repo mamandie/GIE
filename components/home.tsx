@@ -42,6 +42,29 @@ const navigation = [
   ["Partenariats", "#partenariats"],
   ["Contact", "#contact"],
 ];
+function contactFormErrors(form: HTMLFormElement): Record<string, string> {
+  const values = new FormData(form);
+  const value = (name: string) => String(values.get(name) || "").trim();
+  const errors: Record<string, string> = {};
+  if (!value("name")) errors.name = "Veuillez renseigner votre nom complet.";
+  const email = form.elements.namedItem("email") as HTMLInputElement;
+  if (!value("email")) errors.email = "Veuillez renseigner votre adresse e-mail.";
+  else if (email.validity.typeMismatch) errors.email = "Veuillez saisir une adresse e-mail valide, par exemple nom@exemple.com.";
+  const phone = value("phone");
+  const phoneDigits = phone.replace(/\D/g, "");
+  if (phone && (!/^\+?[\d\s().-]+$/.test(phone) || phoneDigits.length < 6 || phoneDigits.length > 15)) {
+    errors.phone = "Veuillez saisir un numéro valide, par exemple +221 77 123 45 67.";
+  }
+  if (!value("subject")) errors.subject = "Veuillez choisir l’objet de votre demande.";
+  if (!value("message")) errors.message = "Veuillez écrire votre message.";
+  else if (Array.from(value("message")).length < 10) errors.message = "Votre message doit contenir au moins 10 caractères.";
+  const limits: Record<string, number> = { name: 120, email: 254, organization: 160, phone: 40, message: 5000 };
+  for (const [field, limit] of Object.entries(limits)) {
+    if (Array.from(value(field)).length > limit) errors[field] = `Veuillez limiter ce champ à ${limit} caractères.`;
+  }
+  if (!values.get("consent")) errors.consent = "Veuillez accepter l’utilisation de vos informations pour que nous puissions vous répondre.";
+  return errors;
+}
 function Reveal({
   children,
   className = "",
@@ -157,6 +180,8 @@ export default function Home() {
   const [legal, setLegal] = useState<string | null>(null);
   const [paused, setPaused] = useState(false);
   const [formStatus, setFormStatus] = useState("");
+  const [formErrors, setFormErrors] = useState<Record<string, string>>({});
+  const [validationStarted, setValidationStarted] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const sending = useRef(false);
   const menuButton = useRef<HTMLButtonElement>(null);
@@ -227,10 +252,26 @@ export default function Home() {
       localStorage.setItem("gie-theme", next);
     } catch {}
   };
+  const fieldValidation = (name: string) => ({
+    "aria-invalid": Boolean(formErrors[name]),
+    "aria-describedby": formErrors[name] ? `contact-${name}-error` : undefined,
+  });
+  const fieldError = (name: string) => formErrors[name] ? (
+    <small className="field-error" id={`contact-${name}-error`}>{formErrors[name]}</small>
+  ) : null;
   const submit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (sending.current) return;
     const form = e.currentTarget;
+    const errors = contactFormErrors(form);
+    setValidationStarted(true);
+    setFormErrors(errors);
+    if (Object.keys(errors).length) {
+      setFormStatus("Veuillez corriger les champs indiqués avant d’envoyer votre message.");
+      const firstInvalid = form.elements.namedItem(Object.keys(errors)[0]);
+      if (firstInvalid instanceof HTMLElement) firstInvalid.focus();
+      return;
+    }
     const values = new FormData(form);
     if (values.get("website")) return;
     const endpoint = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || "/api/contact.php";
@@ -259,6 +300,8 @@ export default function Home() {
         "Merci, votre message a bien été envoyé. Nous reviendrons vers vous.",
       );
       form.reset();
+      setValidationStarted(false);
+      setFormErrors({});
     } catch {
       setFormStatus(
         "L’envoi n’a pas pu être confirmé. Veuillez réessayer ou écrire à gie.oasn@gmail.com.",
@@ -831,7 +874,15 @@ export default function Home() {
               )}
             </Reveal>
             <Reveal className="contact-form-wrap">
-              <form onSubmit={submit} aria-busy={isSending}>
+              <form
+                onSubmit={submit}
+                noValidate
+                aria-busy={isSending}
+                onChange={(event) => {
+                  if (!sending.current) setFormStatus("");
+                  if (validationStarted) setFormErrors(contactFormErrors(event.currentTarget));
+                }}
+              >
                 <h3>Parlons de vos ambitions.</h3>
                 <p className="form-intro">
                   Présentez-nous votre idée, votre organisation ou votre envie
@@ -842,37 +893,57 @@ export default function Home() {
                     Nom complet <span>*</span>
                     <input
                       name="name"
+                      {...fieldValidation("name")}
                       autoComplete="name"
                       required
                       maxLength={120}
                       placeholder="Votre nom"
                     />
+                    {fieldError("name")}
                   </label>
                   <label>
                     Adresse e-mail <span>*</span>
                     <input
                       name="email"
+                      {...fieldValidation("email")}
                       type="email"
                       autoComplete="email"
                       required
                       maxLength={254}
                       placeholder="vous@organisation.com"
                     />
+                    {fieldError("email")}
+                  </label>
+                </div>
+                <div className="form-row">
+                  <label>
+                    Organisation <span className="optional">(facultatif)</span>
+                    <input
+                      name="organization"
+                      {...fieldValidation("organization")}
+                      autoComplete="organization"
+                      maxLength={160}
+                      placeholder="Le nom de votre organisation"
+                    />
+                    {fieldError("organization")}
+                  </label>
+                  <label>
+                    Numéro de téléphone <span className="optional">(facultatif)</span>
+                    <input
+                      name="phone"
+                      {...fieldValidation("phone")}
+                      type="tel"
+                      autoComplete="tel"
+                      maxLength={40}
+                      placeholder="+221 77 123 45 67"
+                    />
+                    {fieldError("phone")}
                   </label>
                 </div>
                 <label>
-                  Organisation <span className="optional">(facultatif)</span>
-                  <input
-                    name="organization"
-                    autoComplete="organization"
-                    maxLength={160}
-                    placeholder="Le nom de votre organisation"
-                  />
-                </label>
-                <label>
                   Objet <span>*</span>
                   <div className="select-wrap">
-                    <select name="subject" required defaultValue="">
+                    <select name="subject" required defaultValue="" {...fieldValidation("subject")}>
                       <option value="" disabled>
                         Comment pouvons-nous collaborer ?
                       </option>
@@ -884,24 +955,27 @@ export default function Home() {
                     </select>
                     <ChevronDown size={16} />
                   </div>
+                  {fieldError("subject")}
                 </label>
                 <label>
                   Votre message <span>*</span>
                   <textarea
                     name="message"
+                    {...fieldValidation("message")}
                     required
                     minLength={10}
                     maxLength={5000}
                     rows={3}
                     placeholder="Quelques mots pour commencer…"
                   />
+                  {fieldError("message")}
                 </label>
                 <label className="honeypot" aria-hidden="true">
                   Site web
                   <input name="website" tabIndex={-1} autoComplete="off" />
                 </label>
                 <label className="consent">
-                  <input name="consent" type="checkbox" required />
+                  <input name="consent" type="checkbox" required {...fieldValidation("consent")} />
                   <span>
                     J’accepte que mes informations soient utilisées pour
                     répondre à ma demande.{" "}
@@ -913,6 +987,7 @@ export default function Home() {
                     </button>
                   </span>
                 </label>
+                {fieldError("consent")}
                 <button type="submit" className="button gold send-button" disabled={isSending}>
                   {isSending ? "Envoi en cours…" : "Envoyer mon message"} <Send size={17} />
                 </button>
