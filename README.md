@@ -38,12 +38,12 @@ Dans le dépôt GitHub, ouvrir **Settings → Secrets and variables → Actions 
 
 Pousser ces modifications sur `prod`, puis lancer le workflow **Deploy to OVH (FTP)** depuis **Actions → Run workflow** en sélectionnant `prod` si nécessaire. Le déploiement écrit `26kfape5xi/mail-config.local.php` par SFTP avec les permissions `0600`, hors du dossier public `26kfape5xi/out/`. Il configure Gmail avec les valeurs par défaut du service. Quand le secret est fourni, il remplace la configuration mail distante ; sans secret, il conserve un fichier existant et refuse le déploiement s’il manque. Le fichier local et le secret ne sont jamais copiés dans `out/`.
 
-Le mail est en français, bleu nuit et or, avec logo embarqué (visible même sans URL publique du site), coordonnées, organisation, objet, message, date de Dakar et bouton de réponse. Le champ `Reply-To` permet de répondre directement au visiteur. Les messages envoyés par un simple lien `mailto:` gardent la mise en forme choisie par le visiteur.
+Le mail est en français, avec un petit logo doré transparent centré dans un en-tête compact, le nom du GIE en doré, les coordonnées, l’organisation, l’objet, le message, la date de Dakar et un bouton de réponse. Le logo est embarqué dans le message pour fonctionner sans URL publique du site. Le champ `Reply-To` permet de répondre directement au visiteur. Les messages envoyés par un simple lien `mailto:` gardent la mise en forme choisie par le visiteur.
 
 Le formulaire affiche un succès uniquement après acceptation du message par le serveur SMTP. Cette acceptation ne garantit pas le classement en boîte principale : vérifier aussi les courriers indésirables lors du premier essai. Aucun message n’est enregistré en JSON sur le site. La limitation à cinq tentatives par adresse IP sur quinze minutes utilise un fichier temporaire verrouillé, avec identifiants hachés et sans contenu de message. Elle est prévue pour cet hébergement unique.
 
 ```sh
-npm run test:mail  # validation, HTML, MIME/logo, destinataire, anti-spam et erreurs HTTP ; aucun mail envoyé
+npm run test:mail  # validation, HTML, MIME, destinataire, anti-spam et erreurs HTTP ; aucun mail envoyé
 npm run mail:preview  # aperçu HTML local dans /tmp/gie-contact-email-preview.html
 ```
 

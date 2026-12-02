@@ -49,14 +49,14 @@ $unsafe = validateContact(array_replace($valid, [
     'name' => '<b>Aminata</b>', 'message' => '<script>alert("test")</script> & du texte',
     'to' => 'intrus@example.com',
 ]));
-$mail = createContactMail(mailConfiguration(['smtp_password' => 'test-only']), $unsafe, dirname(__DIR__) . '/public/images/logo.png');
+$mail = createContactMail(mailConfiguration(['smtp_password' => 'test-only']), $unsafe, dirname(__DIR__) . '/public/images/logo-mail-transparent.png');
 check(count($mail->getToAddresses()) === 1 && $mail->getToAddresses()[0][0] === 'gie.oasn@gmail.com', 'Destinataire imposé côté serveur');
 check(array_values($mail->getReplyToAddresses())[0][0] === 'aminata@example.com', 'Répondre au visiteur');
 check(!str_contains($mail->Body, '<script>') && str_contains($mail->Body, '&lt;script&gt;'), 'Échapper le contenu HTML');
 check(str_contains($mail->Body, '&lt;b&gt;Aminata&lt;/b&gt;'), 'Échapper le nom dans tout le modèle');
 check($mail->preSend(), 'Assembler le vrai message MIME sans envoyer');
 $mime = $mail->getSentMIMEMessage();
-check(str_contains($mime, 'Content-ID: <gie-logo>'), 'Logo embarqué dans le mail');
+check(str_contains($mime, 'Content-ID: <gie-logo>') && count($mail->getAttachments()) === 1, 'Logo transparent embarqué dans le mail');
 check(str_contains($mime, 'multipart/alternative'), 'Version HTML et texte');
 check(str_contains($mime, 'Reply-To:') && str_contains($mime, 'aminata@example.com'), 'Reply-To dans le MIME');
 check($mail->SMTPSecure !== '' && $mail->SMTPAuth, 'SMTP authentifié et chiffré');

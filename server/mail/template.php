@@ -23,11 +23,10 @@ function contactEmailHtml(array $data): string
 <tr><td align="center" style="padding:32px 12px;">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:620px;background-color:#ffffff;border-radius:20px;overflow:hidden;border:1px solid #e0e6ed;">
 <tr><td style="height:5px;background-color:#e8b74f;font-size:0;">&nbsp;</td></tr>
-<tr><td style="padding:32px;background-color:#04152b;">
-<table role="presentation" cellspacing="0" cellpadding="0"><tr>
-<td style="padding-right:16px;"><img src="cid:gie-logo" width="72" height="72" alt="Logo du GIE" style="display:block;border:0;border-radius:12px;background-color:#ffffff;"></td>
-<td><p style="margin:0 0 6px;color:#e8b74f;font-size:11px;letter-spacing:2px;">GIE OPPORTUNITÉ D’AFRIQUE</p><p style="margin:0;color:#ffffff;font-size:24px;font-weight:bold;line-height:1.3;">Une nouvelle rencontre<br>commence ici.</p></td>
-</tr></table>
+<tr><td align="center" bgcolor="#04152b" style="padding:24px 24px 20px;background-color:#04152b;text-align:center;border-bottom:1px solid #e5eaf0;">
+<table role="presentation" align="center" cellspacing="0" cellpadding="0" style="margin:0 auto 12px;"><tr><td align="center"><img src="cid:gie-logo" width="96" height="96" alt="Logo doré du GIE Opportunité d’Afrique" style="display:block;width:96px;height:96px;border:0;"></td></tr></table>
+<p style="margin:0 0 8px;color:#e8b74f;font-size:11px;font-weight:bold;letter-spacing:2px;">GIE OPPORTUNITÉ D’AFRIQUE</p>
+<p style="margin:0;color:#e8b74f;font-size:18px;font-weight:bold;line-height:1.4;">Une nouvelle rencontre commence ici.</p>
 </td></tr>
 <tr><td style="padding:32px 32px 20px;">
 <p style="margin:0 0 12px;color:#9a6d19;font-size:11px;font-weight:bold;letter-spacing:2px;">NOUVEAU MESSAGE DU SITE</p>
