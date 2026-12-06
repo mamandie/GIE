@@ -2059,6 +2059,26 @@ footer {
   display: flex;
 }
 
+.footer-ownership {
+  flex-direction: column;
+  gap: 6px;
+  display: flex;
+}
+
+.footer-signature {
+  line-height: 1.6;
+}
+
+.footer-signature a {
+  color: #e8b74f;
+  text-underline-offset: 3px;
+  display: inline;
+}
+
+.footer-signature a:hover, .footer-signature a:focus-visible {
+  text-decoration: underline;
+}
+
 .detail-dialog {
   border: 1px solid var(--line);
   background: var(--bg);

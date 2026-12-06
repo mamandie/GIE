@@ -1428,6 +1428,23 @@ footer {
   gap: 8px;
   align-items: center;
 }
+.footer-ownership {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.footer-signature {
+  line-height: 1.6;
+}
+.footer-signature a {
+  display: inline;
+  color: #e8b74f;
+  text-underline-offset: 3px;
+}
+.footer-signature a:hover,
+.footer-signature a:focus-visible {
+  text-decoration: underline;
+}
 .detail-dialog {
   padding: 0;
   border: 1px solid var(--line);

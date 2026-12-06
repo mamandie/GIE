@@ -3053,10 +3053,41 @@ function Home() {
                             className: "footer-bottom",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: "footer-ownership",
                                     children: [
-                                        "© ",
-                                        new Date().getFullYear(),
-                                        " GIE Opportunité d’Afrique."
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            children: [
+                                                "© ",
+                                                new Date().getFullYear(),
+                                                " GIE Opportunité d’Afrique."
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/components/home.tsx",
+                                            lineNumber: 1102,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            className: "footer-signature",
+                                            children: [
+                                                "Conçu et développé par",
+                                                " ",
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    href: "https://die-niang.vercel.app/",
+                                                    target: "_blank",
+                                                    rel: "noopener noreferrer",
+                                                    "aria-label": "Die Niang — portfolio, nouvel onglet",
+                                                    children: "Die Niang"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/home.tsx",
+                                                    lineNumber: 1105,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/components/home.tsx",
+                                            lineNumber: 1103,
+                                            columnNumber: 15
+                                        }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
@@ -3070,7 +3101,7 @@ function Home() {
                                             children: "Mentions légales"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1103,
+                                            lineNumber: 1116,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3078,7 +3109,7 @@ function Home() {
                                             children: "Confidentialité"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1106,
+                                            lineNumber: 1119,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3090,19 +3121,19 @@ function Home() {
                                                     size: 15
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1110,
+                                                    lineNumber: 1123,
                                                     columnNumber: 32
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1109,
+                                            lineNumber: 1122,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1102,
+                                    lineNumber: 1115,
                                     columnNumber: 13
                                 }, this)
                             ]
@@ -3142,12 +3173,12 @@ function Home() {
                         "aria-label": "Fermer la fenêtre",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {}, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 1135,
+                            lineNumber: 1148,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 1128,
+                        lineNumber: 1141,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3158,14 +3189,14 @@ function Home() {
                                 children: "GIE OPPORTUNITÉ D’AFRIQUE"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 1138,
+                                lineNumber: 1151,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                 children: legal === "mentions" ? "Mentions légales" : "Confidentialité"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 1139,
+                                lineNumber: 1152,
                                 columnNumber: 13
                             }, this),
                             legal === "mentions" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -3174,42 +3205,14 @@ function Home() {
                                         children: "Ce site présente les activités et la vision du GIE Opportunité d’Afrique."
                                     }, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1144,
+                                        lineNumber: 1157,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         children: "Les informations d’immatriculation, le siège social, le responsable de publication et les coordonnées officielles sont en cours de validation. Elles devront être complétées avant l’ouverture publique du site."
                                     }, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1148,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/components/home.tsx",
-                                lineNumber: 1143,
-                                columnNumber: 15
-                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "Le formulaire recueille uniquement les informations que vous saisissez pour traiter votre demande de contact. Votre message est transmis à l’équipe du GIE à l’adresse gie.oasn@gmail.com, via le service de messagerie configuré sur le serveur."
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1157,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "Votre préférence de thème est enregistrée localement dans votre navigateur. Aucun outil de mesure d’audience ni cookie publicitaire n’est intégré à cette version."
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1163,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "Pour toute demande concernant les informations transmises, vous pouvez écrire à gie.oasn@gmail.com. Le responsable du traitement et la durée de conservation devront être précisés avant l’ouverture publique du site."
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1168,
+                                        lineNumber: 1161,
                                         columnNumber: 17
                                     }, this)
                                 ]
@@ -3217,17 +3220,45 @@ function Home() {
                                 fileName: "[project]/components/home.tsx",
                                 lineNumber: 1156,
                                 columnNumber: 15
+                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: "Le formulaire recueille uniquement les informations que vous saisissez pour traiter votre demande de contact. Votre message est transmis à l’équipe du GIE à l’adresse gie.oasn@gmail.com, via le service de messagerie configuré sur le serveur."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/home.tsx",
+                                        lineNumber: 1170,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: "Votre préférence de thème est enregistrée localement dans votre navigateur. Aucun outil de mesure d’audience ni cookie publicitaire n’est intégré à cette version."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/home.tsx",
+                                        lineNumber: 1176,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: "Pour toute demande concernant les informations transmises, vous pouvez écrire à gie.oasn@gmail.com. Le responsable du traitement et la durée de conservation devront être précisés avant l’ouverture publique du site."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/home.tsx",
+                                        lineNumber: 1181,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/home.tsx",
+                                lineNumber: 1169,
+                                columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 1137,
+                        lineNumber: 1150,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 1116,
+                lineNumber: 1129,
                 columnNumber: 7
             }, this)
         ]

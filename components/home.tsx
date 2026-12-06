@@ -1098,7 +1098,20 @@ export default function Home() {
             </a>
           </div>
           <div className="footer-bottom">
-            <span>© {new Date().getFullYear()} GIE Opportunité d’Afrique.</span>
+            <span className="footer-ownership">
+              <span>© {new Date().getFullYear()} GIE Opportunité d’Afrique.</span>
+              <span className="footer-signature">
+                Conçu et développé par{" "}
+                <a
+                  href="https://die-niang.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Die Niang — portfolio, nouvel onglet"
+                >
+                  Die Niang
+                </a>
+              </span>
+            </span>
             <div>
               <button onClick={() => setLegal("mentions")}>
                 Mentions légales
