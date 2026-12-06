@@ -1,5 +1,6 @@
 "use client";
 import {
+  Fragment,
   useEffect,
   useRef,
   useState,
@@ -35,6 +36,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { sectors, contact, news } from "@/lib/content";
+const homeTitle = "Là où les talents se rencontre, des idées naissent et prennent vie pour faire grandir l’Afrique.";
 const navigation = [
   ["Accueil", "#accueil"],
   ["À propos", "#a-propos"],
@@ -403,11 +405,21 @@ export default function Home() {
             <div className="hero-scene">
               <img
                 className="hero-image"
-                src="/images/hero-landscape-without-drone.png"
-                alt="Des professionnels africains devant des champs, des infrastructures et une carte lumineuse de l’Afrique, avec un drone en vol."
+                src="/images/Innovation agricole africaine aux arachides.png"
+                alt="Des professionnels africains, une récolte d’arachides, des champs et des infrastructures devant une carte lumineuse de l’Afrique, avec un drone en vol."
                 width={1672}
                 height={941}
                 fetchPriority="high"
+              />
+              {/* Reuse the clean sky beneath the animated drone to cover the
+                  drone already present in the new illustration. */}
+              <img
+                className="hero-drone-backdrop"
+                src="/images/hero-drone-sky.webp"
+                width={220}
+                height={112}
+                alt=""
+                aria-hidden="true"
               />
               <div className="hero-sun" aria-hidden="true" />
               <img
@@ -435,26 +447,27 @@ export default function Home() {
                   <span className="gold-line" /> GIE OPPORTUNITÉ D’AFRIQUE
                 </div>
                 <h1 id="home-title">
-                  {["Là où les talents se rencontre, des idées naissent et prennent vie pour faire grandir l’Afrique."].map(
-                    (line, li) => (
-                      <span key={li} style={{ display: "block" }}>
-                        {line.split("").map((ch, i) => (
+                  {Array.from(homeTitle.matchAll(/\S+/g), (word) => (
+                    <Fragment key={word.index}>
+                      <span className="home-title-word">
+                        {word[0].split("").map((ch, i) => (
                           <motion.span
                             key={i}
                             initial={{ opacity: 0, y: 12 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{
-                              delay: (li * 28 + i) * 0.08,
+                              delay: (word.index + i) * 0.08,
                               duration: 0.6,
                             }}
                             style={{ display: "inline-block" }}
                           >
-                            {ch === " " ? "\u00A0" : ch}
+                            {ch}
                           </motion.span>
                         ))}
                       </span>
-                    ),
-                  )}
+                      {" "}
+                    </Fragment>
+                  ))}
                 </h1>
               </div>
               <div className="home-intro-copy">

@@ -44,6 +44,7 @@ var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.sign
 ;
 ;
 ;
+const homeTitle = "Là où les talents se rencontre, des idées naissent et prennent vie pour faire grandir l’Afrique.";
 const navigation = [
     [
         "Accueil",
@@ -145,7 +146,7 @@ function Reveal({ children, className = "" }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/home.tsx",
-        lineNumber: 77,
+        lineNumber: 79,
         columnNumber: 5
     }, this);
 }
@@ -180,12 +181,12 @@ function AfricaMap() {
                             opacity: ".65"
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 116,
+                            lineNumber: 118,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 108,
+                        lineNumber: 110,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("radialGradient", {
@@ -196,7 +197,7 @@ function AfricaMap() {
                                 stopOpacity: ".12"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 119,
+                                lineNumber: 121,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
@@ -205,13 +206,13 @@ function AfricaMap() {
                                 stopOpacity: "0"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 120,
+                                lineNumber: 122,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 118,
+                        lineNumber: 120,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("clipPath", {
@@ -221,26 +222,26 @@ function AfricaMap() {
                                 d: "M137 56 192 43 219 62 252 58 271 79 312 83 338 113 348 147 370 168 383 203 432 202 420 232 386 263 365 281 351 327 331 356 322 400 299 422 281 471 250 498 228 478 216 434 196 399 189 355 176 318 153 281 116 272 78 277 46 253 36 219 42 182 67 160 71 127 96 98 117 94Z"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 123,
+                                lineNumber: 125,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                 d: "m391 361 11 20-10 57-20 27-9-20 8-48Z"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 124,
+                                lineNumber: 126,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 122,
+                        lineNumber: 124,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 107,
+                lineNumber: 109,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -250,7 +251,7 @@ function AfricaMap() {
                 fill: "url(#halo)"
             }, void 0, false, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 127,
+                lineNumber: 129,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
@@ -263,7 +264,7 @@ function AfricaMap() {
                         r: "220"
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 129,
+                        lineNumber: 131,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -272,20 +273,20 @@ function AfricaMap() {
                         r: "175"
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 130,
+                        lineNumber: 132,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M10 270h480M250 25v490"
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 131,
+                        lineNumber: 133,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 128,
+                lineNumber: 130,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
@@ -299,7 +300,7 @@ function AfricaMap() {
                         fill: "url(#dots)"
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 134,
+                        lineNumber: 136,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
@@ -311,18 +312,18 @@ function AfricaMap() {
                             d: "M79 220Q220 80 327 187M79 220Q210 180 268 360M79 220Q190 300 328 274M268 360Q220 220 327 187M268 360Q332 349 328 274"
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 141,
+                            lineNumber: 143,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 135,
+                        lineNumber: 137,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 133,
+                lineNumber: 135,
                 columnNumber: 7
             }, this),
             [
@@ -360,7 +361,7 @@ function AfricaMap() {
                             opacity: ".14"
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 152,
+                            lineNumber: 154,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -370,7 +371,7 @@ function AfricaMap() {
                             fill: "#F3BD49"
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 161,
+                            lineNumber: 163,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -381,13 +382,13 @@ function AfricaMap() {
                             opacity: ".5"
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 162,
+                            lineNumber: 164,
                             columnNumber: 11
                         }, this)
                     ]
                 }, i, true, {
                     fileName: "[project]/components/home.tsx",
-                    lineNumber: 151,
+                    lineNumber: 153,
                     columnNumber: 9
                 }, this)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("text", {
@@ -399,7 +400,7 @@ function AfricaMap() {
                 children: "COOPÉRATION"
             }, void 0, false, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 165,
+                lineNumber: 167,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("text", {
@@ -411,13 +412,13 @@ function AfricaMap() {
                 children: "PERSPECTIVES"
             }, void 0, false, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 168,
+                lineNumber: 170,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/home.tsx",
-        lineNumber: 100,
+        lineNumber: 102,
         columnNumber: 5
     }, this);
 }
@@ -534,7 +535,7 @@ function Home() {
             children: formErrors[name]
         }, void 0, false, {
             fileName: "[project]/components/home.tsx",
-            lineNumber: 260,
+            lineNumber: 262,
             columnNumber: 5
         }, this) : null;
     const submit = async (e)=>{
@@ -592,7 +593,7 @@ function Home() {
                 children: "Aller au contenu"
             }, void 0, false, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 317,
+                lineNumber: 319,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
@@ -612,7 +613,7 @@ function Home() {
                                     height: "74"
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 327,
+                                    lineNumber: 329,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -627,25 +628,25 @@ function Home() {
                                                     children: "."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 331,
+                                                    lineNumber: 333,
                                                     columnNumber: 26
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 330,
+                                            lineNumber: 332,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 328,
+                                    lineNumber: 330,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 322,
+                            lineNumber: 324,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -657,12 +658,12 @@ function Home() {
                                     children: label
                                 }, href, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 337,
+                                    lineNumber: 339,
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 335,
+                            lineNumber: 337,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -677,18 +678,18 @@ function Home() {
                                         size: 19
                                     }, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 357,
+                                        lineNumber: 359,
                                         columnNumber: 35
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$moon$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Moon$3e$__["Moon"], {
                                         size: 19
                                     }, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 357,
+                                        lineNumber: 359,
                                         columnNumber: 55
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 347,
+                                    lineNumber: 349,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -700,13 +701,13 @@ function Home() {
                                             size: 16
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 360,
+                                            lineNumber: 362,
                                             columnNumber: 30
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 359,
+                                    lineNumber: 361,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -718,33 +719,33 @@ function Home() {
                                     onClick: ()=>setMenuOpen(!menuOpen),
                                     children: menuOpen ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {}, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 370,
+                                        lineNumber: 372,
                                         columnNumber: 27
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__["Menu"], {}, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 370,
+                                        lineNumber: 372,
                                         columnNumber: 35
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 362,
+                                    lineNumber: 364,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 346,
+                            lineNumber: 348,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/home.tsx",
-                    lineNumber: 321,
+                    lineNumber: 323,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 320,
+                lineNumber: 322,
                 columnNumber: 7
             }, this),
             menuOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -763,19 +764,19 @@ function Home() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 383,
+                                    lineNumber: 385,
                                     columnNumber: 15
                                 }, this),
                                 label,
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {}, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 385,
+                                    lineNumber: 387,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, href, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 382,
+                            lineNumber: 384,
                             columnNumber: 13
                         }, this)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -788,19 +789,19 @@ function Home() {
                                 size: 18
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 393,
+                                lineNumber: 395,
                                 columnNumber: 28
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 388,
+                        lineNumber: 390,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 376,
+                lineNumber: 378,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -822,14 +823,26 @@ function Home() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                             className: "hero-image",
-                                            src: "/images/hero-landscape-without-drone.png",
-                                            alt: "Des professionnels africains devant des champs, des infrastructures et une carte lumineuse de l’Afrique, avec un drone en vol.",
+                                            src: "/images/Innovation agricole africaine aux arachides.png",
+                                            alt: "Des professionnels africains, une récolte d’arachides, des champs et des infrastructures devant une carte lumineuse de l’Afrique, avec un drone en vol.",
                                             width: 1672,
                                             height: 941,
                                             fetchPriority: "high"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 404,
+                                            lineNumber: 406,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                            className: "hero-drone-backdrop",
+                                            src: "/images/hero-drone-sky.webp",
+                                            width: 220,
+                                            height: 112,
+                                            alt: "",
+                                            "aria-hidden": "true"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/home.tsx",
+                                            lineNumber: 416,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -837,7 +850,7 @@ function Home() {
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 412,
+                                            lineNumber: 424,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
@@ -847,18 +860,18 @@ function Home() {
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 413,
+                                            lineNumber: 425,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 403,
+                                    lineNumber: 405,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 399,
+                                lineNumber: 401,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -870,24 +883,24 @@ function Home() {
                                     size: 16
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 427,
+                                    lineNumber: 439,
                                     columnNumber: 23
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
                                     size: 16
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 427,
+                                    lineNumber: 439,
                                     columnNumber: 44
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 421,
+                                lineNumber: 433,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 398,
+                        lineNumber: 400,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -907,60 +920,65 @@ function Home() {
                                                         className: "gold-line"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 435,
+                                                        lineNumber: 447,
                                                         columnNumber: 19
                                                     }, this),
                                                     " GIE OPPORTUNITÉ D’AFRIQUE"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 434,
+                                                lineNumber: 446,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                                                 id: "home-title",
-                                                children: [
-                                                    "Là où les talents se rencontre, des idées naissent et prennent vie pour faire grandir l’Afrique."
-                                                ].map((line, li)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        style: {
-                                                            display: "block"
-                                                        },
-                                                        children: line.split("").map((ch, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$motion$2f$dist$2f$es$2f$react$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["motion"].span, {
-                                                                initial: {
-                                                                    opacity: 0,
-                                                                    y: 12
-                                                                },
-                                                                animate: {
-                                                                    opacity: 1,
-                                                                    y: 0
-                                                                },
-                                                                transition: {
-                                                                    delay: (li * 28 + i) * 0.08,
-                                                                    duration: 0.6
-                                                                },
-                                                                style: {
-                                                                    display: "inline-block"
-                                                                },
-                                                                children: ch === " " ? "\u00A0" : ch
-                                                            }, i, false, {
+                                                children: Array.from(homeTitle.matchAll(/\S+/g), (word)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                className: "home-title-word",
+                                                                children: word[0].split("").map((ch, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$motion$2f$dist$2f$es$2f$react$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["motion"].span, {
+                                                                        initial: {
+                                                                            opacity: 0,
+                                                                            y: 12
+                                                                        },
+                                                                        animate: {
+                                                                            opacity: 1,
+                                                                            y: 0
+                                                                        },
+                                                                        transition: {
+                                                                            delay: (word.index + i) * 0.08,
+                                                                            duration: 0.6
+                                                                        },
+                                                                        style: {
+                                                                            display: "inline-block"
+                                                                        },
+                                                                        children: ch
+                                                                    }, i, false, {
+                                                                        fileName: "[project]/components/home.tsx",
+                                                                        lineNumber: 454,
+                                                                        columnNumber: 27
+                                                                    }, this))
+                                                            }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 442,
-                                                                columnNumber: 27
-                                                            }, this))
-                                                    }, li, false, {
+                                                                lineNumber: 452,
+                                                                columnNumber: 23
+                                                            }, this),
+                                                            " "
+                                                        ]
+                                                    }, word.index, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 440,
-                                                        columnNumber: 23
+                                                        lineNumber: 451,
+                                                        columnNumber: 21
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 437,
+                                                lineNumber: 449,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 433,
+                                        lineNumber: 445,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -970,7 +988,7 @@ function Home() {
                                                 children: "Des talents qui se rencontrent. Des idées qui prennent racine. Nous réunissons les énergies pour faire grandir les opportunités de l’Afrique."
                                             }, void 0, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 461,
+                                                lineNumber: 474,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -982,35 +1000,35 @@ function Home() {
                                                         size: 18
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 467,
+                                                        lineNumber: 480,
                                                         columnNumber: 43
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 466,
+                                                lineNumber: 479,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 460,
+                                        lineNumber: 473,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 432,
+                                lineNumber: 444,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 431,
+                            lineNumber: 443,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 430,
+                        lineNumber: 442,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1044,14 +1062,14 @@ function Home() {
                                             size: 20
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 484,
+                                            lineNumber: 497,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             children: label
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 485,
+                                            lineNumber: 498,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1059,24 +1077,24 @@ function Home() {
                                             children: "✦"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 486,
+                                            lineNumber: 499,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, label, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 483,
+                                    lineNumber: 496,
                                     columnNumber: 17
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 474,
+                            lineNumber: 487,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 473,
+                        lineNumber: 486,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1099,12 +1117,12 @@ function Home() {
                                                 loading: "lazy"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 500,
+                                                lineNumber: 513,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 499,
+                                            lineNumber: 512,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1115,7 +1133,7 @@ function Home() {
                                                     children: "✦"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 509,
+                                                    lineNumber: 522,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1123,33 +1141,33 @@ function Home() {
                                                         "Des compétences réunies.",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 512,
+                                                            lineNumber: 525,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                             children: "Des perspectives élargies."
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 513,
+                                                            lineNumber: 526,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 510,
+                                                    lineNumber: 523,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
                                                     size: 26
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 515,
+                                                    lineNumber: 528,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 508,
+                                            lineNumber: 521,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1157,13 +1175,13 @@ function Home() {
                                             children: "LA FORCE DU COLLECTIF"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 517,
+                                            lineNumber: 530,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 498,
+                                    lineNumber: 511,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Reveal, {
@@ -1176,14 +1194,14 @@ function Home() {
                                                     className: "gold-line"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 521,
+                                                    lineNumber: 534,
                                                     columnNumber: 17
                                                 }, this),
                                                 "01 — LE GROUPEMENT"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 520,
+                                            lineNumber: 533,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1192,40 +1210,40 @@ function Home() {
                                                 "Unir les forces.",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 526,
+                                                    lineNumber: 539,
                                                     columnNumber: 17
                                                 }, this),
                                                 "Révéler les opportunités.",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 528,
+                                                    lineNumber: 541,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: "Construire l’avenir."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 529,
+                                                    lineNumber: 542,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 524,
+                                            lineNumber: 537,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Le GIE Opportunité d’Afrique est un groupement d’intérêt économique qui œuvre à favoriser la coopération, à stimuler les investissements et à encourager des initiatives innovantes."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 531,
+                                            lineNumber: 544,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Notre ambition : contribuer à un développement économique et durable, en respectant les réalités, les cultures et les aspirations du continent."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 536,
+                                            lineNumber: 549,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1251,20 +1269,20 @@ function Home() {
                                                             size: 20
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 550,
+                                                            lineNumber: 563,
                                                             columnNumber: 23
                                                         }, this),
                                                         label
                                                     ]
                                                 }, label, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 549,
+                                                    lineNumber: 562,
                                                     columnNumber: 21
                                                 }, this);
                                             })
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 541,
+                                            lineNumber: 554,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1278,19 +1296,19 @@ function Home() {
                                                     size: 18
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 565,
+                                                    lineNumber: 578,
                                                     columnNumber: 29
                                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$plus$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Plus$3e$__["Plus"], {
                                                     size: 18
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 565,
+                                                    lineNumber: 578,
                                                     columnNumber: 51
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 556,
+                                            lineNumber: 569,
                                             columnNumber: 15
                                         }, this),
                                         expanded && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1301,7 +1319,7 @@ function Home() {
                                                     children: "Notre démarche s’appuie sur la coopération nationale et internationale, la mobilisation des compétences et l’encouragement de l’innovation. La participation des membres et la transparence sont au cœur de notre vision de la gouvernance."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 569,
+                                                    lineNumber: 582,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1313,36 +1331,36 @@ function Home() {
                                                             size: 16
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 577,
+                                                            lineNumber: 590,
                                                             columnNumber: 44
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 576,
+                                                    lineNumber: 589,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 568,
+                                            lineNumber: 581,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 519,
+                                    lineNumber: 532,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 497,
+                            lineNumber: 510,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 492,
+                        lineNumber: 505,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1364,14 +1382,14 @@ function Home() {
                                                             className: "gold-line"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 593,
+                                                            lineNumber: 606,
                                                             columnNumber: 19
                                                         }, this),
                                                         "02 — NOS DOMAINES"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 605,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1380,39 +1398,39 @@ function Home() {
                                                         "Des secteurs essentiels.",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 598,
+                                                            lineNumber: 611,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: "Un potentiel immense."
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 599,
+                                                            lineNumber: 612,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 596,
+                                                    lineNumber: 609,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 591,
+                                            lineNumber: 604,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Quatre domaines stratégiques pour accompagner le développement économique africain."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 602,
+                                            lineNumber: 615,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 590,
+                                    lineNumber: 603,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1428,14 +1446,14 @@ function Home() {
                                                     height: "700"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 610,
+                                                    lineNumber: 623,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     className: "sector-overlay"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 617,
+                                                    lineNumber: 630,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1448,20 +1466,20 @@ function Home() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 619,
+                                                            lineNumber: 632,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: s.tag
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 620,
+                                                            lineNumber: 633,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 618,
+                                                    lineNumber: 631,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1475,20 +1493,20 @@ function Home() {
                                                                     children: s.title
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/home.tsx",
-                                                                    lineNumber: 628,
+                                                                    lineNumber: 641,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                     children: s.description
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/home.tsx",
-                                                                    lineNumber: 629,
+                                                                    lineNumber: 642,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 627,
+                                                            lineNumber: 640,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1497,40 +1515,40 @@ function Home() {
                                                                 size: 23
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 632,
+                                                                lineNumber: 645,
                                                                 columnNumber: 23
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 631,
+                                                            lineNumber: 644,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 622,
+                                                    lineNumber: 635,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, s.id, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 609,
+                                            lineNumber: 622,
                                             columnNumber: 17
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 607,
+                                    lineNumber: 620,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 589,
+                            lineNumber: 602,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 584,
+                        lineNumber: 597,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1545,7 +1563,7 @@ function Home() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(AfricaMap, {}, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 647,
+                                            lineNumber: 660,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1555,20 +1573,20 @@ function Home() {
                                                     className: "status-dot"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 649,
+                                                    lineNumber: 662,
                                                     columnNumber: 17
                                                 }, this),
                                                 "UNE VISION COMMUNE, SANS FRONTIÈRES"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 648,
+                                            lineNumber: 661,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 646,
+                                    lineNumber: 659,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Reveal, {
@@ -1580,14 +1598,14 @@ function Home() {
                                                     className: "gold-line"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 655,
+                                                    lineNumber: 668,
                                                     columnNumber: 17
                                                 }, this),
                                                 "03 — NOTRE VISION"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 654,
+                                            lineNumber: 667,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1596,7 +1614,7 @@ function Home() {
                                                 "Une Afrique connectée,",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 660,
+                                                    lineNumber: 673,
                                                     columnNumber: 17
                                                 }, this),
                                                 "innovante et ",
@@ -1604,20 +1622,20 @@ function Home() {
                                                     children: "prospère."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 661,
+                                                    lineNumber: 674,
                                                     columnNumber: 30
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 658,
+                                            lineNumber: 671,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Nous croyons en une Afrique où la coopération, l’innovation et la mobilisation des ressources créent de nouvelles perspectives pour les générations présentes et futures."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 663,
+                                            lineNumber: 676,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1636,49 +1654,49 @@ function Home() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 676,
+                                                            lineNumber: 689,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                             children: s
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 677,
+                                                            lineNumber: 690,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
                                                             size: 17
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 678,
+                                                            lineNumber: 691,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, s, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 675,
+                                                    lineNumber: 688,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 668,
+                                            lineNumber: 681,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 653,
+                                    lineNumber: 666,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 645,
+                            lineNumber: 658,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 640,
+                        lineNumber: 653,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1697,14 +1715,14 @@ function Home() {
                                                     className: "gold-line"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 693,
+                                                    lineNumber: 706,
                                                     columnNumber: 17
                                                 }, this),
                                                 "04 — PARTENARIATS & COOPÉRATION"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 692,
+                                            lineNumber: 705,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1713,27 +1731,27 @@ function Home() {
                                                 "Grandir ensemble.",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 698,
+                                                    lineNumber: 711,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: "Réussir ensemble."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 699,
+                                                    lineNumber: 712,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 696,
+                                            lineNumber: 709,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Le développement économique repose sur la capacité à réunir les compétences, les ressources et les ambitions. Construisons des partenariats durables, fondés sur la confiance et une vision partagée."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 701,
+                                            lineNumber: 714,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1748,19 +1766,19 @@ function Home() {
                                                             size: 17
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 714,
+                                                            lineNumber: 727,
                                                             columnNumber: 21
                                                         }, this),
                                                         s
                                                     ]
                                                 }, s, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 713,
+                                                    lineNumber: 726,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 707,
+                                            lineNumber: 720,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1772,19 +1790,19 @@ function Home() {
                                                     size: 18
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 720,
+                                                    lineNumber: 733,
                                                     columnNumber: 36
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 719,
+                                            lineNumber: 732,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 691,
+                                    lineNumber: 704,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Reveal, {
@@ -1798,7 +1816,7 @@ function Home() {
                                             height: "800"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 724,
+                                            lineNumber: 737,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1808,7 +1826,7 @@ function Home() {
                                                     size: 29
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 732,
+                                                    lineNumber: 745,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1816,43 +1834,43 @@ function Home() {
                                                         "La confiance,",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 735,
+                                                            lineNumber: 748,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                             children: "première richesse."
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 736,
+                                                            lineNumber: 749,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 733,
+                                                    lineNumber: 746,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 731,
+                                            lineNumber: 744,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 723,
+                                    lineNumber: 736,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 690,
+                            lineNumber: 703,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 685,
+                        lineNumber: 698,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1874,14 +1892,14 @@ function Home() {
                                                             className: "gold-line"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 751,
+                                                            lineNumber: 764,
                                                             columnNumber: 19
                                                         }, this),
                                                         "05 — À SUIVRE"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 750,
+                                                    lineNumber: 763,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1892,19 +1910,19 @@ function Home() {
                                                             children: "perspectives."
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 755,
+                                                            lineNumber: 768,
                                                             columnNumber: 32
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 754,
+                                                    lineNumber: 767,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 749,
+                                            lineNumber: 762,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1912,13 +1930,13 @@ function Home() {
                                             children: "LE REGARD DU GIE"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 758,
+                                            lineNumber: 771,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 748,
+                                    lineNumber: 761,
                                     columnNumber: 13
                                 }, this),
                                 __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$content$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["news"].length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1931,7 +1949,7 @@ function Home() {
                                                     loading: "lazy"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 764,
+                                                    lineNumber: 777,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1942,21 +1960,21 @@ function Home() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 765,
+                                                    lineNumber: 778,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                     children: n.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 768,
+                                                    lineNumber: 781,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     children: n.description
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 769,
+                                                    lineNumber: 782,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1967,24 +1985,24 @@ function Home() {
                                                             size: 16
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 771,
+                                                            lineNumber: 784,
                                                             columnNumber: 37
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 770,
+                                                    lineNumber: 783,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, n.url, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 763,
+                                            lineNumber: 776,
                                             columnNumber: 19
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 761,
+                                    lineNumber: 774,
                                     columnNumber: 15
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Reveal, {
                                     className: "news-empty",
@@ -1994,7 +2012,7 @@ function Home() {
                                             children: "↗"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 778,
+                                            lineNumber: 791,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2003,7 +2021,7 @@ function Home() {
                                                     children: "De nouvelles perspectives se préparent."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 780,
+                                                    lineNumber: 793,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2011,20 +2029,20 @@ function Home() {
                                                         "Les actualités du groupement seront partagées ici.",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 783,
+                                                            lineNumber: 796,
                                                             columnNumber: 21
                                                         }, this),
                                                         "En attendant, faisons connaissance."
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 781,
+                                                    lineNumber: 794,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 779,
+                                            lineNumber: 792,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2036,30 +2054,30 @@ function Home() {
                                                     size: 19
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 788,
+                                                    lineNumber: 801,
                                                     columnNumber: 39
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 787,
+                                            lineNumber: 800,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 777,
+                                    lineNumber: 790,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 747,
+                            lineNumber: 760,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 742,
+                        lineNumber: 755,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2076,7 +2094,7 @@ function Home() {
                                     }
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 796,
+                                    lineNumber: 809,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2093,12 +2111,12 @@ function Home() {
                                             }
                                         }, i, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 805,
+                                            lineNumber: 818,
                                             columnNumber: 17
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 803,
+                                    lineNumber: 816,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2106,7 +2124,7 @@ function Home() {
                                     "aria-hidden": "true"
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 816,
+                                    lineNumber: 829,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Reveal, {
@@ -2117,7 +2135,7 @@ function Home() {
                                             children: "DES AMBITIONS AUX ACTIONS"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 818,
+                                            lineNumber: 831,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2126,27 +2144,27 @@ function Home() {
                                                 "Cultivons les opportunités.",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 821,
+                                                    lineNumber: 834,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: "Construisons demain."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 822,
+                                                    lineNumber: 835,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 819,
+                                            lineNumber: 832,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Réunissons nos compétences et nos ressources pour faire grandir des projets durables, ancrés dans les réalités du continent."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 824,
+                                            lineNumber: 837,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2161,13 +2179,13 @@ function Home() {
                                                             size: 18
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 830,
+                                                            lineNumber: 843,
                                                             columnNumber: 45
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 829,
+                                                    lineNumber: 842,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2179,36 +2197,36 @@ function Home() {
                                                             size: 18
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 41
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 832,
+                                                    lineNumber: 845,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 828,
+                                            lineNumber: 841,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 817,
+                                    lineNumber: 830,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 795,
+                            lineNumber: 808,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 794,
+                        lineNumber: 807,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2228,14 +2246,14 @@ function Home() {
                                                     className: "gold-line"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 847,
+                                                    lineNumber: 860,
                                                     columnNumber: 17
                                                 }, this),
                                                 "06 — FAISONS LE PREMIER PAS"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 846,
+                                            lineNumber: 859,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2244,33 +2262,33 @@ function Home() {
                                                 "Les opportunités",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 852,
+                                                    lineNumber: 865,
                                                     columnNumber: 17
                                                 }, this),
                                                 "de demain commencent",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 854,
+                                                    lineNumber: 867,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: "par un échange."
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 855,
+                                                    lineNumber: 868,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 850,
+                                            lineNumber: 863,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "Vous êtes entrepreneur, investisseur, partenaire ou institution ? Échangeons sur les possibilités de collaboration."
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 857,
+                                            lineNumber: 870,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2280,7 +2298,7 @@ function Home() {
                                                     size: 30
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 862,
+                                                    lineNumber: 875,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2288,20 +2306,20 @@ function Home() {
                                                         "Des connexions humaines.",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 865,
+                                                            lineNumber: 878,
                                                             columnNumber: 19
                                                         }, this),
                                                         "Une ambition africaine."
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 863,
+                                                    lineNumber: 876,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 861,
+                                            lineNumber: 874,
                                             columnNumber: 15
                                         }, this),
                                         __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$content$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["contact"].email && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2313,19 +2331,19 @@ function Home() {
                                                     size: 17
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 872,
+                                                    lineNumber: 885,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 870,
+                                            lineNumber: 883,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 845,
+                                    lineNumber: 858,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Reveal, {
@@ -2343,7 +2361,7 @@ function Home() {
                                                 children: "Parlons de vos ambitions."
                                             }, void 0, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 886,
+                                                lineNumber: 899,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2351,7 +2369,7 @@ function Home() {
                                                 children: "Présentez-nous votre idée, votre organisation ou votre envie de collaborer."
                                             }, void 0, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 887,
+                                                lineNumber: 900,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2364,7 +2382,7 @@ function Home() {
                                                                 children: "*"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 893,
+                                                                lineNumber: 906,
                                                                 columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -2376,14 +2394,14 @@ function Home() {
                                                                 placeholder: "Votre nom"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 894,
+                                                                lineNumber: 907,
                                                                 columnNumber: 21
                                                             }, this),
                                                             fieldError("name")
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 892,
+                                                        lineNumber: 905,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -2393,7 +2411,7 @@ function Home() {
                                                                 children: "*"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 905,
+                                                                lineNumber: 918,
                                                                 columnNumber: 36
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -2406,20 +2424,20 @@ function Home() {
                                                                 placeholder: "vous@organisation.com"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 906,
+                                                                lineNumber: 919,
                                                                 columnNumber: 21
                                                             }, this),
                                                             fieldError("email")
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 904,
+                                                        lineNumber: 917,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 891,
+                                                lineNumber: 904,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2433,7 +2451,7 @@ function Home() {
                                                                 children: "(facultatif)"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 920,
+                                                                lineNumber: 933,
                                                                 columnNumber: 34
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -2444,14 +2462,14 @@ function Home() {
                                                                 placeholder: "Le nom de votre organisation"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 921,
+                                                                lineNumber: 934,
                                                                 columnNumber: 21
                                                             }, this),
                                                             fieldError("organization")
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 919,
+                                                        lineNumber: 932,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -2462,7 +2480,7 @@ function Home() {
                                                                 children: "(facultatif)"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 931,
+                                                                lineNumber: 944,
                                                                 columnNumber: 41
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -2474,20 +2492,20 @@ function Home() {
                                                                 placeholder: "+221 77 123 45 67"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 932,
+                                                                lineNumber: 945,
                                                                 columnNumber: 21
                                                             }, this),
                                                             fieldError("phone")
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 930,
+                                                        lineNumber: 943,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 918,
+                                                lineNumber: 931,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -2497,7 +2515,7 @@ function Home() {
                                                         children: "*"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 944,
+                                                        lineNumber: 957,
                                                         columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2515,68 +2533,68 @@ function Home() {
                                                                         children: "Comment pouvons-nous collaborer ?"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/home.tsx",
-                                                                        lineNumber: 947,
+                                                                        lineNumber: 960,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                         children: "Devenir partenaire"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/home.tsx",
-                                                                        lineNumber: 950,
+                                                                        lineNumber: 963,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                         children: "Rejoindre le GIE"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/home.tsx",
-                                                                        lineNumber: 951,
+                                                                        lineNumber: 964,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                         children: "Opportunité d’investissement"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/home.tsx",
-                                                                        lineNumber: 952,
+                                                                        lineNumber: 965,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                         children: "Demande d’information"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/home.tsx",
-                                                                        lineNumber: 953,
+                                                                        lineNumber: 966,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                         children: "Autre demande"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/home.tsx",
-                                                                        lineNumber: 954,
+                                                                        lineNumber: 967,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 946,
+                                                                lineNumber: 959,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$down$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronDown$3e$__["ChevronDown"], {
                                                                 size: 16
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 956,
+                                                                lineNumber: 969,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 945,
+                                                        lineNumber: 958,
                                                         columnNumber: 19
                                                     }, this),
                                                     fieldError("subject")
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 943,
+                                                lineNumber: 956,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -2586,7 +2604,7 @@ function Home() {
                                                         children: "*"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 961,
+                                                        lineNumber: 974,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -2599,14 +2617,14 @@ function Home() {
                                                         placeholder: "Quelques mots pour commencer…"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 962,
+                                                        lineNumber: 975,
                                                         columnNumber: 19
                                                     }, this),
                                                     fieldError("message")
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 960,
+                                                lineNumber: 973,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -2620,13 +2638,13 @@ function Home() {
                                                         autoComplete: "off"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 975,
+                                                        lineNumber: 988,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 973,
+                                                lineNumber: 986,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -2639,7 +2657,7 @@ function Home() {
                                                         ...fieldValidation("consent")
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 978,
+                                                        lineNumber: 991,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2652,19 +2670,19 @@ function Home() {
                                                                 children: "Confidentialité"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/home.tsx",
-                                                                lineNumber: 982,
+                                                                lineNumber: 995,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 979,
+                                                        lineNumber: 992,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 977,
+                                                lineNumber: 990,
                                                 columnNumber: 17
                                             }, this),
                                             fieldError("consent"),
@@ -2679,13 +2697,13 @@ function Home() {
                                                         size: 17
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 992,
+                                                        lineNumber: 1005,
                                                         columnNumber: 75
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 991,
+                                                lineNumber: 1004,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2695,35 +2713,35 @@ function Home() {
                                                 children: formStatus
                                             }, void 0, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 994,
+                                                lineNumber: 1007,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 877,
+                                        lineNumber: 890,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 876,
+                                    lineNumber: 889,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 844,
+                            lineNumber: 857,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 839,
+                        lineNumber: 852,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 397,
+                lineNumber: 399,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
@@ -2748,7 +2766,7 @@ function Home() {
                                                     height: "78"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1007,
+                                                    lineNumber: 1020,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2763,25 +2781,25 @@ function Home() {
                                                                     children: "."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/home.tsx",
-                                                                    lineNumber: 1016,
+                                                                    lineNumber: 1029,
                                                                     columnNumber: 30
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/components/home.tsx",
-                                                            lineNumber: 1015,
+                                                            lineNumber: 1028,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1013,
+                                                    lineNumber: 1026,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1006,
+                                            lineNumber: 1019,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2789,20 +2807,20 @@ function Home() {
                                                 "Rassembler les ambitions.",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1022,
+                                                    lineNumber: 1035,
                                                     columnNumber: 17
                                                 }, this),
                                                 "Ouvrir le champ des possibles."
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1020,
+                                            lineNumber: 1033,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1005,
+                                    lineNumber: 1018,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2812,7 +2830,7 @@ function Home() {
                                             children: "Navigation"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1027,
+                                            lineNumber: 1040,
                                             columnNumber: 15
                                         }, this),
                                         navigation.slice(1).map(([label, href])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2820,13 +2838,13 @@ function Home() {
                                                 children: label
                                             }, href, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 1029,
+                                                lineNumber: 1042,
                                                 columnNumber: 17
                                             }, this))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1026,
+                                    lineNumber: 1039,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2836,7 +2854,7 @@ function Home() {
                                             children: "Nos domaines"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1035,
+                                            lineNumber: 1048,
                                             columnNumber: 15
                                         }, this),
                                         __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$content$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["sectors"].map((s)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2844,13 +2862,13 @@ function Home() {
                                                 children: s.title
                                             }, s.id, false, {
                                                 fileName: "[project]/components/home.tsx",
-                                                lineNumber: 1037,
+                                                lineNumber: 1050,
                                                 columnNumber: 17
                                             }, this))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1034,
+                                    lineNumber: 1047,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2860,7 +2878,7 @@ function Home() {
                                             children: "Liens utiles"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1043,
+                                            lineNumber: 1056,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2868,7 +2886,7 @@ function Home() {
                                             children: "Notre vision"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1044,
+                                            lineNumber: 1057,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2876,7 +2894,7 @@ function Home() {
                                             children: "Devenir partenaire"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1045,
+                                            lineNumber: 1058,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2884,7 +2902,7 @@ function Home() {
                                             children: "Actualités"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1046,
+                                            lineNumber: 1059,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2892,7 +2910,7 @@ function Home() {
                                             children: "Nous contacter"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1047,
+                                            lineNumber: 1060,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2903,19 +2921,19 @@ function Home() {
                                                     size: 19
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1050,
+                                                    lineNumber: 1063,
                                                     columnNumber: 56
                                                 }, this) : label === "YouTube" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$youtube$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Youtube$3e$__["Youtube"], {
                                                     size: 19
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1051,
+                                                    lineNumber: 1064,
                                                     columnNumber: 45
                                                 }, this) : label === "Facebook" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$facebook$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Facebook$3e$__["Facebook"], {
                                                     size: 19
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1052,
+                                                    lineNumber: 1065,
                                                     columnNumber: 46
                                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                     width: "19",
@@ -2927,12 +2945,12 @@ function Home() {
                                                         d: "M16.6 2H13v13.2a3 3 0 1 1-2.6-3V8.6a6.6 6.6 0 1 0 6.2 6.6V8.5a9 9 0 0 0 5.4 1.8V6.7A5.4 5.4 0 0 1 16.6 2Z"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/home.tsx",
-                                                        lineNumber: 1053,
+                                                        lineNumber: 1066,
                                                         columnNumber: 110
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1053,
+                                                    lineNumber: 1066,
                                                     columnNumber: 23
                                                 }, this);
                                                 return url ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2949,7 +2967,7 @@ function Home() {
                                                     children: icon
                                                 }, label, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1055,
+                                                    lineNumber: 1068,
                                                     columnNumber: 21
                                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     className: "social-pending",
@@ -2959,25 +2977,25 @@ function Home() {
                                                     children: icon
                                                 }, label, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1065,
+                                                    lineNumber: 1078,
                                                     columnNumber: 21
                                                 }, this);
                                             })
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1048,
+                                            lineNumber: 1061,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1042,
+                                    lineNumber: 1055,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 1004,
+                            lineNumber: 1017,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2991,7 +3009,7 @@ function Home() {
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1076,
+                                            lineNumber: 1089,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2999,20 +3017,20 @@ function Home() {
                                                 "Ancrés en Afrique.",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1077,
+                                                    lineNumber: 1090,
                                                     columnNumber: 39
                                                 }, this),
                                                 "Ouverts sur le monde."
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1077,
+                                            lineNumber: 1090,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1075,
+                                    lineNumber: 1088,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3024,20 +3042,20 @@ function Home() {
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1080,
+                                            lineNumber: 1093,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$content$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["contact"].email
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1081,
+                                            lineNumber: 1094,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1079,
+                                    lineNumber: 1092,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3049,19 +3067,19 @@ function Home() {
                                             size: 19
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1084,
+                                            lineNumber: 1097,
                                             columnNumber: 37
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1083,
+                                    lineNumber: 1096,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 1074,
+                            lineNumber: 1087,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3075,7 +3093,7 @@ function Home() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1088,
+                                    lineNumber: 1101,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3085,7 +3103,7 @@ function Home() {
                                             children: "Mentions légales"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1090,
+                                            lineNumber: 1103,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3093,7 +3111,7 @@ function Home() {
                                             children: "Confidentialité"
                                         }, void 0, false, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1093,
+                                            lineNumber: 1106,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3105,36 +3123,36 @@ function Home() {
                                                     size: 15
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/home.tsx",
-                                                    lineNumber: 1097,
+                                                    lineNumber: 1110,
                                                     columnNumber: 32
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/home.tsx",
-                                            lineNumber: 1096,
+                                            lineNumber: 1109,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/home.tsx",
-                                    lineNumber: 1089,
+                                    lineNumber: 1102,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 1087,
+                            lineNumber: 1100,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/home.tsx",
-                    lineNumber: 1003,
+                    lineNumber: 1016,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 1002,
+                lineNumber: 1015,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("dialog", {
@@ -3157,12 +3175,12 @@ function Home() {
                         "aria-label": "Fermer la fenêtre",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {}, void 0, false, {
                             fileName: "[project]/components/home.tsx",
-                            lineNumber: 1122,
+                            lineNumber: 1135,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 1115,
+                        lineNumber: 1128,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3173,14 +3191,14 @@ function Home() {
                                 children: "GIE OPPORTUNITÉ D’AFRIQUE"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 1125,
+                                lineNumber: 1138,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                 children: legal === "mentions" ? "Mentions légales" : "Confidentialité"
                             }, void 0, false, {
                                 fileName: "[project]/components/home.tsx",
-                                lineNumber: 1126,
+                                lineNumber: 1139,
                                 columnNumber: 13
                             }, this),
                             legal === "mentions" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -3189,42 +3207,14 @@ function Home() {
                                         children: "Ce site présente les activités et la vision du GIE Opportunité d’Afrique."
                                     }, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1131,
+                                        lineNumber: 1144,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         children: "Les informations d’immatriculation, le siège social, le responsable de publication et les coordonnées officielles sont en cours de validation. Elles devront être complétées avant l’ouverture publique du site."
                                     }, void 0, false, {
                                         fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1135,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/components/home.tsx",
-                                lineNumber: 1130,
-                                columnNumber: 15
-                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "Le formulaire recueille uniquement les informations que vous saisissez pour traiter votre demande de contact. Votre message est transmis à l’équipe du GIE à l’adresse gie.oasn@gmail.com, via le service de messagerie configuré sur le serveur."
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1144,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "Votre préférence de thème est enregistrée localement dans votre navigateur. Aucun outil de mesure d’audience ni cookie publicitaire n’est intégré à cette version."
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1150,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        children: "Pour toute demande concernant les informations transmises, vous pouvez écrire à gie.oasn@gmail.com. Le responsable du traitement et la durée de conservation devront être précisés avant l’ouverture publique du site."
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/home.tsx",
-                                        lineNumber: 1155,
+                                        lineNumber: 1148,
                                         columnNumber: 17
                                     }, this)
                                 ]
@@ -3232,23 +3222,51 @@ function Home() {
                                 fileName: "[project]/components/home.tsx",
                                 lineNumber: 1143,
                                 columnNumber: 15
+                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: "Le formulaire recueille uniquement les informations que vous saisissez pour traiter votre demande de contact. Votre message est transmis à l’équipe du GIE à l’adresse gie.oasn@gmail.com, via le service de messagerie configuré sur le serveur."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/home.tsx",
+                                        lineNumber: 1157,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: "Votre préférence de thème est enregistrée localement dans votre navigateur. Aucun outil de mesure d’audience ni cookie publicitaire n’est intégré à cette version."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/home.tsx",
+                                        lineNumber: 1163,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: "Pour toute demande concernant les informations transmises, vous pouvez écrire à gie.oasn@gmail.com. Le responsable du traitement et la durée de conservation devront être précisés avant l’ouverture publique du site."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/home.tsx",
+                                        lineNumber: 1168,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/home.tsx",
+                                lineNumber: 1156,
+                                columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/home.tsx",
-                        lineNumber: 1124,
+                        lineNumber: 1137,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/home.tsx",
-                lineNumber: 1103,
+                lineNumber: 1116,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/home.tsx",
-        lineNumber: 316,
+        lineNumber: 318,
         columnNumber: 5
     }, this);
 }

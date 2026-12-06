@@ -7,6 +7,7 @@ const config = (phase: string): NextConfig => ({
     },
   } : { output: "export" as const }),
   images: { unoptimized: true },
+  devIndicators: false,
   poweredByHeader: false,
   turbopack: { root: process.cwd() },
 });

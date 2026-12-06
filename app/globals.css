@@ -303,10 +303,11 @@ p {
 }
 .mobile-menu {
   position: fixed;
-  inset: 80px 0 0;
+  inset: 0;
   z-index: 45;
   background: #04152b;
-  padding: 35px 24px;
+  padding: 115px 24px 35px;
+  overflow-y: auto;
   color: #fff;
 }
 .mobile-menu > a:not(.button) {
@@ -368,6 +369,20 @@ p {
   object-fit: cover;
   object-position: center;
 }
+.hero-drone-backdrop {
+  position: absolute;
+  /* Lossless sky crop at (1096, 490), sized 220 × 112 in the 1672 × 941 scene. */
+  left: calc(1096 / 1672 * 100%);
+  top: calc(490 / 941 * 100%);
+  width: calc(220 / 1672 * 100%);
+  height: calc(112 / 941 * 100%);
+  pointer-events: none;
+  mask-image: radial-gradient(
+    ellipse closest-side,
+    #000 85%,
+    transparent 100%
+  );
+}
 .hero-sun {
   position: absolute;
   left: 34.4%;
@@ -402,7 +417,7 @@ p {
 .hero-drone {
   position: absolute;
   left: 72.1%;
-  top: 52%;
+  top: 58%;
   width: 9%;
   height: auto;
   translate: -50% -50%;
@@ -456,13 +471,17 @@ p {
 }
 .home-intro h1 {
   color: var(--heading);
-  font-size: clamp(44.08px, 5.452vw, 78.88px);
+  font-size: clamp(42px, 5.18vw, 75px);
   line-height: 1.12;
   letter-spacing: -2.8px;
   font-weight: 500;
 }
 .home-intro h1 span {
   color: var(--gold);
+}
+.home-title-word {
+  display: inline-block;
+  white-space: nowrap;
 }
 .home-intro-copy p {
   font-size: 14px;
@@ -484,7 +503,7 @@ p {
     gap: 26px;
   }
   .home-intro h1 {
-    font-size: clamp(39.44px, 9.86vw, 60.32px);
+    font-size: clamp(37.5px, 9.36vw, 57.3px);
     letter-spacing: -1.5px;
   }
 }
@@ -1457,6 +1476,14 @@ footer {
   padding-top: 65px;
 }
 @media (max-width: 1150px) {
+  /* Keep the full landscape visible on tablets and phones, with room for
+     the fixed navigation above it rather than cropping into the people. */
+  .hero {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1672 / 941;
+    margin-top: 100px;
+  }
   .container {
     width: calc(100% - 72px);
   }
@@ -1608,13 +1635,17 @@ footer {
     width: calc(100% - 24px);
   }
   .hero {
-    margin: 10px 10px 0;
-    height: calc(100svh - 20px);
-    min-height: 420px;
+    margin: 82px 10px 0;
     border-radius: 22px;
   }
+  .hero-animation-control {
+    right: 12px;
+    bottom: 12px;
+    width: 44px;
+    height: 44px;
+  }
   .mobile-menu {
-    top: 100px;
+    padding-top: 135px;
   }
   .sector-ribbon {
     margin: 0 10px;
