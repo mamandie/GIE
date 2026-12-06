@@ -3349,7 +3349,7 @@ const contact = {
         },
         {
             label: "TikTok",
-            url: ""
+            url: "https://www.tiktok.com/@gir.opportunit.da?_r=1&_t=ZN-9C0ODLkDbQU"
         }
     ]
 };

@@ -50,7 +50,7 @@ export const contact = {
     { label: "Instagram", url: "https://www.instagram.com/gie.oasn?dlrf=ZDBhZmtmM2VnaGVo" },
     { label: "YouTube", url: "" },
     { label: "Facebook", url: "" },
-    { label: "TikTok", url: "" },
+    { label: "TikTok", url: "https://www.tiktok.com/@gir.opportunit.da?_r=1&_t=ZN-9C0ODLkDbQU" },
   ],
 };
 export const news = [] as {
